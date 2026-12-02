@@ -13,19 +13,19 @@ A Spicetify extension that adds "Download song", "Download playlist", and "Downl
 ## Requirements
 
 - [Spicetify](https://spicetify.app)
-- [Node.js](https://nodejs.org) (for building the extension)
+- [Node.js](https://nodejs.org) + [pnpm](https://pnpm.io) (for building the extension)
 - [Python](https://python.org) + [uv](https://github.com/astral-sh/uv) (for the companion service)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp)
 - [ffmpeg](https://ffmpeg.org)
 
 ## Installation
 
-Clone the repository and install Node dependencies:
+Clone the repository and install Node dependencies with pnpm:
 
 ```bash
 git clone https://github.com/grademach/spotify-downloader.git
 cd spotify-downloader
-npm install
+pnpm install
 ```
 
 Run the install script:

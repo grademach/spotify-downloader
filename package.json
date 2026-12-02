@@ -8,6 +8,7 @@
     "watch": "spicetify-creator --watch"
   },
   "license": "MIT",
+  "packageManager": "pnpm@12.23.0",
   "devDependencies": {
     "@types/react": "^18.2.61",
     "@types/react-dom": "^18.2.19",
