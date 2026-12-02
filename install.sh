@@ -3,7 +3,7 @@ set -e
 
 # Build the extension
 echo "Building extension..."
-npm run build-local
+pnpm run build-local
 
 # Find the Spicetify extensions directory
 SPICETIFY_DIR=$(spicetify path userdata 2>/dev/null)
